@@ -1,4 +1,4 @@
-<h2 data-importer="text" align="left">Hi 👋! I’m Thiago, an Information Systems student from Brazil with hands-on experience building front-end web projects.</h2>
+<h2 data-importer="text" align="left">Hi 👋! I’m Thiago, an Information Systems student from Brazil with hands-on experience building web projects.</h2>
 
 ###
 
