@@ -31,6 +31,14 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           games: galaga
+      - name: Generate Dracula statistics card
+        uses: stats-organization/github-readme-stats-action@724e3a28206c2467298299ee29ae20bde310a383
+        with:
+          card: stats
+          options: 'username=${{ github.repository_owner }}&theme=dracula&show_icons=true&include_all_commits=true'
+          path: dist/stats.svg
+          token: ${{ github.token }}
+          fail_on_error: 'true'
       - name: Publish generated SVGs
         shell: bash
         run: |
@@ -58,3 +66,4 @@ jobs:
           }
           publish snake-output dist/snake.svg
           publish pacman-output dist/galaga-contribution-graph.svg dist/galaga-contribution-graph-dark.svg
+          publish stats-output dist/stats.svg
