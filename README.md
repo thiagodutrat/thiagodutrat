@@ -2,6 +2,7 @@
 
 ## Projetos em destaque
 
+- **[Catálogo de Camisas de Futebol](https://github.com/thiagodutrat/catalogo-camisas-futebol)** Projeto de front-end com busca por time, filtros, seleção de tamanho, sacola e prévia de pedido. [Como testar](https://github.com/thiagodutrat/catalogo-camisas-futebol#como-experimentar)
 - **[Termo no terminal](https://github.com/thiagodutrat/trabalho-algoritmo2)** Jogo em C++ feito para a disciplina de Algoritmos 2. O jogador tem até dez tentativas para descobrir uma palavra de seis letras. O jogo usa um dicionário local e sinaliza letras na posição certa, em outra posição ou sem correspondência.
 - **[Quebra-cabeça de tubos](https://github.com/ufjf-dcc207/ufjf-dcc207-2026-3-a-atv10-thiagodutra06)** Projeto acadêmico em React e TypeScript. O jogo agrupa bolas por cor e usa Context e um reducer para gerenciar o tabuleiro, validar jogadas e contar movimentos. [Como jogar](projetos/tubos/README.md)
 - **[Mascote virtual](https://github.com/ufjf-dcc207/ufjf-dcc207-2026-3-a-atv06-thiagodutra06)** Projeto acadêmico em React e TypeScript. O jogador cuida de um personagem controlando comida, água e energia. A interface muda conforme a saúde do mascote. [Como jogar](projetos/mascote/README.md)
