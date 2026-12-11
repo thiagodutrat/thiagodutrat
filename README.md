@@ -2,8 +2,8 @@
 
 ## Projetos em destaque
 
-- **[Termo no terminal](https://github.com/thiagodutrat/trabalho-algoritmo2)** — Jogo em C++ feito para a disciplina de Algoritmos 2. O jogador tem até dez tentativas para descobrir uma palavra de seis letras. O jogo usa um dicionário local e sinaliza letras na posição certa, em outra posição ou sem correspondência.
-- **[Listas e tabelas em HTML](https://github.com/thiagodutrat/ufjf-dcc202-2025-3-b-atv05-thiagodutra06)** — Atividade de desenvolvimento web da UFJF com páginas separadas para praticar a estrutura de listas e tabelas.
+- **[Termo no terminal](https://github.com/thiagodutrat/trabalho-algoritmo2)** Jogo em C++ feito para a disciplina de Algoritmos 2. O jogador tem até dez tentativas para descobrir uma palavra de seis letras. O jogo usa um dicionário local e sinaliza letras na posição certa, em outra posição ou sem correspondência.
+- **[Listas e tabelas em HTML](https://github.com/thiagodutrat/ufjf-dcc202-2025-3-b-atv05-thiagodutra06)** Atividade de desenvolvimento web da UFJF com páginas separadas para praticar a estrutura de listas e tabelas.
 
 
 ###
