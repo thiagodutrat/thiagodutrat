@@ -3,6 +3,8 @@
 ## Projetos em destaque
 
 - **[Termo no terminal](https://github.com/thiagodutrat/trabalho-algoritmo2)** Jogo em C++ feito para a disciplina de Algoritmos 2. O jogador tem até dez tentativas para descobrir uma palavra de seis letras. O jogo usa um dicionário local e sinaliza letras na posição certa, em outra posição ou sem correspondência.
+- **[Quebra-cabeça de tubos](https://github.com/ufjf-dcc207/ufjf-dcc207-2026-3-a-atv10-thiagodutra06)** — Projeto acadêmico em React e TypeScript. O jogo agrupa bolas por cor e usa Context e um reducer para gerenciar o tabuleiro, validar jogadas e contar movimentos.
+- **[Mascote virtual](https://github.com/ufjf-dcc207/ufjf-dcc207-2026-3-a-atv06-thiagodutra06)** — Projeto acadêmico em React e TypeScript. O jogador cuida de um personagem controlando comida, água e energia. A interface muda conforme a saúde do mascote.
 - **[Listas e tabelas em HTML](https://github.com/thiagodutrat/ufjf-dcc202-2025-3-b-atv05-thiagodutra06)** Atividade de desenvolvimento web da UFJF com páginas separadas para praticar a estrutura de listas e tabelas.
 
 
