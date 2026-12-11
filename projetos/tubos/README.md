@@ -1,4 +1,4 @@
-# Magic Sort — quebra-cabeça de tubos
+# Magic Sort quebra-cabeça de tubos
 
 Atividade da UFJF em React e TypeScript. O objetivo é separar as bolas por cor usando os tubos vazios para reorganizar o tabuleiro.
 
